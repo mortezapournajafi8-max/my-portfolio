@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Full-Stack Developer building custom software, modern websites and web applications.">
+  <title>Full-Stack Developer | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f9fe;
+      color: #183153;
+      line-height: 1.7;
+    }
+    header {
+      background: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5edf7;
+    }
+    .logo { color: #1267e8; font-size: 22px; font-weight: bold; }
+    nav a {
+      color: #34516f;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    .hero {
+      padding: 100px 8%;
+      text-align: center;
+      background: linear-gradient(135deg, #eaf3ff, #ffffff);
+    }
+    .hero h1 { font-size: clamp(34px, 6vw, 58px); margin-bottom: 15px; }
+    .hero h1 span { color: #1267e8; }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 28px;
+      color: #52677f;
+      font-size: 18px;
+    }
+    .button {
+      display: inline-block;
+      background: #1267e8;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: #52677f;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border: 1px solid #e5edf7;
+      border-radius: 12px;
+    }
+    .card h3 { color: #1267e8; margin-bottom: 10px; }
+    .card p { color: #52677f; font-size: 15px; }
+    .contact {
+      background: #eaf3ff;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: white;
+      color: #718096;
+      font-size: 13px;
+    }
+    @media(max-width: 600px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; }
+      .hero { padding: 70px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Developer Portfolio</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Full-Stack <span>Developer</span></h1>
+  <p>
+    I build custom software, modern websites and web applications
+    that help businesses turn ideas into practical digital solutions.
+  </p>
+  <a class="button" href="#contact">Let's Work Together</a>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="about">
+    I am a Full-Stack Developer focused on frontend and backend
+    development, database integration and responsive web applications.
+    I value clean code, reliable performance and clear communication.
+    I am available for remote projects worldwide.
+  </p>
+</section>
+
+<section id="services">
+  <h2 class="section-title">My Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Custom Software</h3>
+      <p>Tailored software solutions designed around business needs.</p>
+    </div>
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Responsive and modern websites for businesses and individuals.</p>
+    </div>
+    <div class="card">
+      <h3>Web Applications</h3>
+      <p>Interactive web applications with frontend and backend functionality.</p>
+    </div>
+    <div class="card">
+      <h3>Database Integration</h3>
+      <p>Database-connected applications and practical data management solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Selected Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Real Estate Lead CRM</h3>
+      <p>A CRM project for managing property leads, customer details and follow-ups.</p>
+    </div>
+    <div class="card">
+      <h3>AppStore Platform</h3>
+      <p>A software marketplace project with application listings and administration features.</p>
+    </div>
+    <div class="card">
+      <h3>Webnoor</h3>
+      <p>A web platform project focused on business services and digital experiences.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Have a Project in Mind?</h2>
+  <p style="margin-bottom:25px;color:#52677f">
+    Let's discuss how I can help your business.
+  </p>
+  <a class="button"
+     href="https://www.linkedin.com/in/morteza-pournajafi1-480429457/">
+     Contact Me on LinkedIn
+  </a>
+</section>
+
+<footer>
+  © 2026 Full-Stack Developer Portfolio
+</footer>
+
+</body>
+</html>
